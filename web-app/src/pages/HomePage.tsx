@@ -15,7 +15,7 @@ const heroSlides = [
     image: "/images/hero-image.jpg",
     title: "Campus Food Delivery Made Simple",
     description:
-      "Connect with local food vendors and enjoy subscription-based meal delivery service right on your campus.",
+      "Get in touch with local food vendors and enjoy subscription-based meal delivery service right on your campus.",
     promotion: "Free delivery on your first order!",
   },
   {
